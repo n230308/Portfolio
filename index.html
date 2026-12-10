@@ -3,15 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- Fixed filename to match style.css -->
+    <meta name="description" content="Portfolio of Manikanta Ambaram, Computer Science student and full-stack developer.">
+    <title>Manikanta Ambaram | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
     <link rel="stylesheet" href="styles.css">
-    <title>Mani | Portfolio</title>
 </head>
 <body>
-    <!-- Navigation -->
     <nav class="navbar">
         <div class="navbar-container">
-            <a href="#home" class="my-name">Mani<span>.</span></a>
+            <a href="#home" class="my-name">Manikanta<span>.</span></a>
 
             <div class="links-container" id="links-container">
                 <ul class="links">
@@ -24,45 +27,116 @@
         </div>
     </nav>
 
-    <!-- Hero Section -->
     <header id="home" class="hero">
-        <div class="hero-content">
-            <p class="greeting">Hi, I'm</p>
-            <h1>Mani</h1>
-            <p class="tagline">Computer Science Student & Full-Stack Developer building clean, scalable web and software applications.</p>
-            <div class="hero-buttons">
-                <a href="#projects" class="btn primary-btn">View Projects</a>
-                <a href="#contact" class="btn secondary-btn">Get in Touch</a>
+        <div class="container">
+            <div class="hero-content">
+                <p class="greeting">Hi, I'm</p>
+                <h1>Manikanta Ambaram</h1>
+                <p class="tagline">
+                    Computer Science student building full-stack web apps with the MERN stack,
+                    writing backend logic in JS, Exploring Deep Learning and AI. Working on practical software projects.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn primary-btn">View Projects</a>
+                    <a href="#contact" class="btn secondary-btn">Get in Touch</a>
+                </div>
             </div>
         </div>
     </header>
 
-    <!-- About Section -->
     <section id="about" class="section">
         <div class="container">
-            <h2 class="section-title">About Me</h2>
+            <h2 class="section-title">Snippet Of Me..</h2>
             <p class="about-text">
-                I'm a developer passionate about solving algorithmic problems and building practical applications.
-                I enjoy working across the stack—from designing clean user interfaces to structuring efficient databases and backend APIs.
+                I'm a Computer Science undergraduate with a foundation in Full-Stack Development, passionate about building practical software applications and solving real-world problems. Currently exploring AI Engineering, Machine Learning, and AI Agents, with a keen interest in developing intelligent applications and autonomous systems.
             </p>
+
+            <h3 class="skills-heading">Technologies &amp; Skills</h3>
             <div class="skills">
-                <span class="skill-tag">HTML5 & CSS3</span>
-                <span class="skill-tag">JavaScript</span>
-                <span class="skill-tag">Java</span>
-                <span class="skill-tag">Python</span>
-                <span class="skill-tag">React</span>
-                <span class="skill-tag">Node.js</span>
-                <span class="skill-tag">SQL / MySQL</span>
-                <span class="skill-tag">Git & GitHub</span>
+                <span class="skill-tag"><i class="devicon-mongodb-plain colored"></i> MongoDB</span>
+                <span class="skill-tag"><i class="devicon-express-original"></i> Express.js</span>
+                <span class="skill-tag"><i class="devicon-react-original colored"></i> React</span>
+                <span class="skill-tag"><i class="devicon-nodejs-plain colored"></i> Node.js</span>
+                <span class="skill-tag"><i class="devicon-java-plain colored"></i> Java</span>
+                <span class="skill-tag"><i class="devicon-python-plain colored"></i> Python</span>
+                <span class="skill-tag"><i class="devicon-mysql-plain colored"></i> MySQL</span>
+                <span class="skill-tag"><i class="devicon-git-plain colored"></i> Git</span>
+                <span class="skill-tag"><i class="devicon-github-original"></i> GitHub</span>
+                <span class="skill-tag">Data Structures</span>
             </div>
         </div>
     </section>
 
-    <!-- Contact Section -->
+    <section id="projects" class="section alt-bg">
+        <div class="container">
+            <h2 class="section-title">My Works and Planned Projects</h2>
+            <p class="section-subtitle">Things I have built or am currently working on.</p>
+
+            <div class="project-grid">
+                <div class="project-card">
+                    <div class="project-top">
+                        <h3>GitTracker</h3>
+                        <span class="badge live">Live</span>
+                    </div>
+                    <p>
+                        A web application to track and explore GitHub activity and repositories in one place.
+                        Deployed online and ready to use.
+                    </p>
+                    <div class="project-tags">
+                        <span>Web App</span>
+                        <span>GitHub API</span>
+                        <span>Vercel</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://git-traccker.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn primary-btn small-btn">Live Demo</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-top">
+                        <h3>Break The Habit</h3>
+                        <span class="badge dev">In Development</span>
+                    </div>
+                    <p>
+                        A screen-time and digital wellness mobile app started for Smart India Hackathon (SIH).
+                        Tracks daily and weekly app usage with goal tracking and an Android home screen widget.
+                    </p>
+                    <div class="project-tags">
+                        <span>Flutter</span>
+                        <span>Dart</span>
+                        <span>Android</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/mani-cdr-dev/Break-The-Habit" target="_blank" rel="noopener noreferrer" class="btn secondary-btn small-btn">GitHub Repo</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-top">
+                        <h3>AI Study Assistant</h3>
+                        <span class="badge planned">Planned</span>
+                    </div>
+                    <p>
+                        An upcoming tool that reads study notes, answers questions from them, and generates
+                        short revision quizzes.
+                    </p>
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>React</span>
+                        <span>LLM APIs</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#contact" class="btn secondary-btn small-btn">Coming Soon</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <section id="contact" class="section">
         <div class="container">
-            <h2 class="section-title">Contact Me</h2>
-            <p class="contact-subtitle">Have a project in mind or want to connect? Send me a message below.</p>
+            <h2 class="section-title">Let's Connect..</h2>
+            <p class="contact-subtitle">Have a project in mind or want to connect? Drop a message below.</p>
 
             <form id="contact-form" class="contact-form">
                 <input type="text" id="name" placeholder="Your Name" required>
@@ -74,9 +148,10 @@
         </div>
     </section>
 
-    <!-- Footer -->
     <footer class="footer">
-        <p>&copy; <span id="year"></span> Mani. Built with HTML | CSS | JavaScript.</p>
+        <div class="container">
+            <p>&copy; <span id="year"></span> Manikanta Ambaram.</p>
+        </div>
     </footer>
 
     <script src="script.js"></script>
